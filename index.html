@@ -1,633 +1,336 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-    <meta charset="utf-8">
-    <title>My Portfolio - Abhilash Kurapati</title>
-    <meta content="width=device-width, initial-scale=1.0" name="viewport">
-    <meta content="Free HTML Templates" name="keywords">
-    <meta content="Free HTML Templates" name="description">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Abhilash Kurapati — AI/ML Engineer · Generative AI, Agentic AI & MLOps</title>
+  <meta name="description" content="Abhilash Kurapati is an AI/ML Engineer with 4+ years building production ML, Generative AI and agentic systems across pharma, healthcare and payments. Try the live in-browser fraud-detection lab.">
+  <meta name="theme-color" content="#060913">
+  <meta property="og:title" content="Abhilash Kurapati — AI/ML Engineer">
+  <meta property="og:description" content="Production ML, GenAI & agentic systems · QLoRA · LangGraph · MCP · MLOps. Includes a live ML model trained in your browser.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23101736'/%3E%3Ccircle cx='18' cy='20' r='5' fill='%237C8CFF'/%3E%3Ccircle cx='18' cy='44' r='5' fill='%237C8CFF'/%3E%3Ccircle cx='46' cy='32' r='6' fill='%233EE0C2'/%3E%3Cpath d='M18 20L46 32M18 44L46 32' stroke='%23B18CFF' stroke-width='3'/%3E%3C/svg%3E">
 
-    <!-- Favicon -->
-    <link  href="img\Screenshot 2025-03-01 192233.png" rel="icon">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
 
-    <!-- Google Web Fonts -->
-    <link rel="preconnect" href="https://fonts.gstatic.com">
-    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700;900&display=swap" rel="stylesheet"> 
-
-    <!-- Font Awesome -->
-    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-
-    <!-- Libraries Stylesheet -->
-    <link href="lib/owlcarousel/assets/owl.carousel.min.css" rel="stylesheet">
-    <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-    <!-- Customized Bootstrap Stylesheet -->
-    <link href="css/style.css" rel="stylesheet">
-    <style>
-        /* Add bottom margin to Blog section */
-        #blog {
-            margin-bottom: 50px; /* Adjust this value as needed */
-        }
-
-        /* Add padding to the Gallery section */
-        #portfolio {
-            padding-top: 50px; /* Adjust this value as needed */
-        }
-
-        /* Ensure the Blog and Gallery sections don't overlap */
-        #blog, #portfolio {
-            min-height: 200px; /* Adjust this as necessary */
-        }
-
-        /* Clearfix for float elements */
-        .clearfix::after {
-            content: "";
-            display: table;
-            clear: both;
-        }
-    </style>
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"Abhilash Kurapati","jobTitle":"AI/ML Engineer",
+   "worksFor":{"@type":"Organization","name":"Johnson & Johnson"},
+   "address":{"@type":"PostalAddress","addressLocality":"Raritan","addressRegion":"NJ"},
+   "alumniOf":[{"@type":"CollegeOrUniversity","name":"Saint Louis University"},{"@type":"CollegeOrUniversity","name":"Chandigarh University"}],
+   "knowsAbout":["Machine Learning","Generative AI","Agentic AI","LLM fine-tuning","MLOps","Fraud detection","Clinical NLP"],
+   "sameAs":["https://www.linkedin.com/in/kurapati-abhilash/","https://github.com/akurapati1"]}
+  </script>
 </head>
+<body>
+  <a class="skip" href="#lab">Skip to content</a>
+  <div id="progress" aria-hidden="true"></div>
+  <div class="spot" id="spot" aria-hidden="true"></div>
 
-<body data-spy="scroll" data-target=".navbar" data-offset="51">
-    <!-- Navbar Start -->
-    <nav class="navbar fixed-top shadow-sm navbar-expand-lg bg-light navbar-light py-3 py-lg-0 px-lg-5">
-        <a href="index.html" class="navbar-brand ml-lg-3">
-            <h1 class="m-0 display-5"><span class="text-primary">AB</span>Kurapati</h1>
-        </a>
-        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse px-lg-3" id="navbarCollapse">
-            <div class="navbar-nav m-auto py-0">
-                <a href="#home" class="nav-item nav-link active">Home</a>
-                <a href="#about" class="nav-item nav-link">About</a>
-                <a href="#qualification" class="nav-item nav-link">Qualification</a>
-                <a href="#skill" class="nav-item nav-link">Skill</a>
-                <a href="#service" class="nav-item nav-link">Service</a>
-                <a href="#portfolio" class="nav-item nav-link">Portfolio</a>
-                <a href="#blog" class="nav-item nav-link">Blog</a>
-                <a href="#contact" class="nav-item nav-link">Contact</a>
-            </div>
-            <a href="https://drive.google.com/uc?export=download&id=1rtwzIyGj147U7S1MRP8Nt9ARI8EEi10R" class="btn btn-outline-primary d-none d-lg-block">Download CV</a>
-        </div>
+  <!-- ===================== NAV ===================== -->
+  <header class="nav" id="nav">
+    <a href="#top" class="brand" aria-label="Abhilash Kurapati — home">
+      <svg viewBox="0 0 64 64" width="28" height="28" aria-hidden="true"><circle cx="16" cy="18" r="6" fill="#7C8CFF"/><circle cx="16" cy="46" r="6" fill="#7C8CFF"/><circle cx="48" cy="32" r="7" fill="#3EE0C2"/><path d="M16 18L48 32M16 46L48 32M16 18L16 46" stroke="#B18CFF" stroke-width="3" fill="none"/></svg>
+      <span>abhilash<em>.ai</em></span>
+    </a>
+    <nav class="links" id="links" aria-label="Primary">
+      <a href="#lab" data-spy="lab">Live ML Lab</a>
+      <a href="#agent" data-spy="agent">Ask Resume</a>
+      <a href="#experience" data-spy="experience">Experience</a>
+      <a href="#pipeline" data-spy="pipeline">Pipeline</a>
+      <a href="#skills" data-spy="skills">Skills</a>
+      <a href="#contact" data-spy="contact">Contact</a>
     </nav>
-    <!-- Navbar End -->
-
-
-    <!-- Video Modal Start -->
-    <div class="modal fade" id="videoModal" tabindex="-1" role="dialog" aria-labelledby="exampleModalLabel" aria-hidden="true">
-        <div class="modal-dialog" role="document">
-            <div class="modal-content">
-                <div class="modal-body">
-                    <button type="button" class="close" data-dismiss="modal" aria-label="Close">
-                        <span aria-hidden="true">&times;</span>
-                    </button>        
-                    <!-- 16:9 aspect ratio -->
-                    <div class="embed-responsive embed-responsive-16by9">
-                        <iframe class="embed-responsive-item" src="" id="video"  allowscriptaccess="always" allow="autoplay"></iframe>
-                    </div>
-                </div>
-            </div>
-        </div>
+    <div class="nav-actions">
+      <button class="kbd-btn" id="open-palette" type="button" aria-label="Open command palette"><kbd>⌘</kbd><kbd>K</kbd></button>
+      <a class="btn btn-sm btn-primary" id="nav-resume" href="Abhilash_Kurapati_AI_ML_Engineer_Resume.pdf" download>Résumé ↓</a>
+      <button class="burger" id="burger" type="button" aria-label="Toggle menu" aria-expanded="false"><span></span><span></span></button>
     </div>
-    <!-- Video Modal End -->
+  </header>
 
-
-    <!-- Header Start -->
-    <div class="container-fluid bg-primary d-flex align-items-center mb-5 py-5" id="home" style="min-height: 100vh;">
-        <div class="container">
-            <div class="row align-items-center">
-                <div class="col-lg-5 px-5 pl-lg-0 pb-5 pb-lg-0">
-                    <img class="img-fluid w-100 rounded-circle shadow-sm" src="img\profile.png" alt="">
-                </div>
-                <div class="col-lg-7 text-center text-lg-left">
-                    <h3 class="text-white font-weight-normal mb-3">I'm</h3>
-                    <h1 class="display-3 text-uppercase text-primary mb-2" style="-webkit-text-stroke: 2px #ffffff;">Abhilash Kurapati</h1>
-                    <h1 class="typed-text-output d-inline font-weight-lighter text-white"></h1>
-                    <div class="typed-text d-none">Full-Stack Developer, Gen AI Application Developer, Springboot Developer</div>
-                    <div class="d-flex align-items-center justify-content-center justify-content-lg-start pt-5">
-                        <a href="https://drive.google.com/uc?export=download&id=1JFsbE88hHGtWHie_PPhOaAafzDlFSPOT" class="btn btn-outline-light mr-5">Resume</a>
-                        <a href="https://github.com/akurapati1" class="btn btn-outline-light mr-5" target="_blank">GitHub</a>
-                        
-                    </div>
-                </div>
-            </div>
+  <main id="top">
+    <!-- ===================== HERO ===================== -->
+    <section class="hero" aria-labelledby="h1">
+      <canvas id="neural-bg" aria-hidden="true"></canvas>
+      <div class="hero-fade" aria-hidden="true"></div>
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow"><span class="pulse"></span> Open to AI/ML roles · Raritan, NJ</p>
+          <h1 id="h1"><span class="line">Abhilash</span> <span class="line grad">Kurapati</span></h1>
+          <p class="role-line"><span class="prompt">&gt;</span> <span id="typed"></span><span class="caret"></span></p>
+          <p class="lede" id="lede"></p>
+          <div class="cta">
+            <a href="#lab" class="btn btn-primary">Try the live ML lab <span aria-hidden="true">→</span></a>
+            <a href="Abhilash_Kurapati_AI_ML_Engineer_Resume.pdf" class="btn btn-ghost" download>Download résumé</a>
+            <a href="#contact" class="btn btn-link">Let's talk</a>
+          </div>
+          <ul class="socials" aria-label="Profiles">
+            <li><a id="s-linkedin" target="_blank" rel="noopener">LinkedIn</a></li>
+            <li><a id="s-github" target="_blank" rel="noopener">GitHub</a></li>
+            <li><a id="s-hashnode" target="_blank" rel="noopener">Writing</a></li>
+          </ul>
         </div>
-    </div>
-    <!-- Header End -->
 
+        <aside class="run-card" aria-label="Career metrics, shown as a training run">
+          <div class="rc-head">
+            <span class="dots"><i></i><i></i><i></i></span>
+            <b>career_run.ipynb</b>
+            <span class="live"><i></i> live</span>
+          </div>
+          <div class="rc-chart">
+            <svg viewBox="0 0 320 120" preserveAspectRatio="none" aria-hidden="true">
+              <defs>
+                <linearGradient id="rcg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7C8CFF" stop-opacity=".45"/><stop offset="1" stop-color="#7C8CFF" stop-opacity="0"/></linearGradient>
+                <linearGradient id="rcl" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#7C8CFF"/><stop offset="1" stop-color="#3EE0C2"/></linearGradient>
+              </defs>
+              <path class="rc-area" d="M0 20 C30 24 50 60 80 66 S130 84 160 86 S230 100 260 102 S300 108 320 108 L320 120 L0 120Z" fill="url(#rcg)"/>
+              <path class="rc-line" d="M0 20 C30 24 50 60 80 66 S130 84 160 86 S230 100 260 102 S300 108 320 108" fill="none" stroke="url(#rcl)" stroke-width="2.5" stroke-linecap="round"/>
+            </svg>
+            <span class="rc-tag">val_loss ↓ across 3 roles</span>
+          </div>
+          <dl class="rc-rows">
+            <div><dt>Gemma 3 · QLoRA</dt><dd>F1 <b data-count="0.86" data-dec="2">0.86</b></dd></div>
+            <div><dt>Readmission · LightGBM</dt><dd>AUROC <b>0.69</b> → <b class="g">0.73</b></dd></div>
+            <div><dt>Fraud · XGBoost + Treelite</dt><dd><b>1,200+</b> TPS @ <b>20ms</b></dd></div>
+            <div><dt>Agent hallucinations</dt><dd><b class="g">−17%</b> / 4 releases</dd></div>
+          </dl>
+        </aside>
+      </div>
+      <a href="#impact" class="scroll-cue" aria-label="Scroll down"><span></span></a>
+    </section>
 
-    <!-- About Start -->
-    <div class="container-fluid py-5" id="about">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">About</h1>
-                <h1 class="position-absolute text-uppercase text-primary">About Me</h1>
+    <!-- ===================== IMPACT ===================== -->
+    <section class="impact" id="impact" aria-label="Impact in numbers">
+      <div class="wrap"><div class="metrics" id="metrics"></div></div>
+      <div class="ticker" aria-hidden="true"><div class="ticker-track" id="ticker"></div></div>
+    </section>
+
+    <!-- ===================== LIVE ML LAB ===================== -->
+    <section class="section" id="lab" aria-labelledby="lab-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">01 — Live ML lab</p>
+          <h2 id="lab-h">A real fraud model, training <span class="grad">in your browser</span></h2>
+          <p class="sec-sub">At Razorpay I scored 2M+ transactions a day. This is that problem in miniature: a cost-sensitive logistic-regression model learning from 2,600 synthetic payments right now — no server, no API. Drag the sliders, drag the heatmap, move the threshold, and watch the score, SHAP-style attributions and precision/recall react instantly.</p>
+        </header>
+
+        <div class="lab" id="fraud-lab">
+          <!-- left: scorer -->
+          <div class="panel scorer reveal">
+            <div class="panel-h"><b>Transaction scorer</b><span class="pill mono" id="latency">—</span></div>
+            <div class="presets" role="group" aria-label="Example transactions">
+              <button type="button" class="chip on" data-preset="grocery">🛒 Grocery run</button>
+              <button type="button" class="chip" data-preset="testing">💳 Card-testing burst</button>
+              <button type="button" class="chip" data-preset="takeover">🕵️ Account takeover</button>
+              <button type="button" class="chip" data-preset="travel">✈️ Late-night travel</button>
             </div>
-            <div class="row align-items-center">
-                <div class="col-lg-5 pb-4 pb-lg-0">
-                    <img class="img-fluid rounded w-100" src="img/abhi.jpg" alt="">
-                </div>
-                <div class="col-lg-7">
-                    <h3 class="mb-4">Software Developer & GEN AI Enthusiast</h3>
-                    <p style="text-align: justify;">I am a passionate Full-Stack Developer with hands-on experience across personal projects, industry-level applications, open-source contributions, and internships. My journey in software development has been shaped by practical learning, problem-solving, and a strong drive for innovation.
+            <div id="lab-sliders" class="sliders"></div>
 
-                        In addition to core development skills, I am adept at leveraging AI tools effectively and efficiently to enhance software development processes. Out of my enthusiasm for Artificial Intelligence, I have built several Retrieval-Augmented Generation (RAG) applications and am actively exploring the fields of Software Development, Generative AI, and Agentic AI.
-                        
-                        </p>
-                    <p style="text-align: justify;">I am committed to continuous learning, building impactful solutions, and pushing the boundaries of technology through creative and practical approaches. I am currently working as a Tech Lead at Open Source with SLU where we give software solutions to our clients in an Open Source way. </p>
-
-                    <div class="row mb-3">
-                        <div class="col-sm-6 py-2"><h6>Name: <span class="text-secondary">Abhilash Kurapati</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Birthday: <span class="text-secondary">27 Novemebr 2001</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Degree: <span class="text-secondary">Masters</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Major: <span class="text-secondary">Computer Science</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Phone: <span class="text-secondary">+1 617-256-8369</span></h6></div>
-                        <div class="col-sm-6 py-2"><h6>Email: <span class="text-secondary">abhilash.kurapati@slu.edu</span></h6></div>
-                        
-                    </div>
-                    <a href="https://www.linkedin.com/in/kurapati-abhilash/" target= "_blank" class="btn btn-outline-primary">Learn More</a>
-                </div>
+            <div class="gauge-wrap">
+              <svg viewBox="0 0 200 118" class="gauge" role="img" aria-label="Fraud risk gauge">
+                <path d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="rgba(160,175,230,.15)" stroke-width="14" stroke-linecap="round"/>
+                <path id="gauge-arc" d="M20 100 A80 80 0 0 1 180 100" fill="none" stroke="var(--teal)" stroke-width="14" stroke-linecap="round" stroke-dasharray="251.3" stroke-dashoffset="251.3"/>
+                <text id="gauge-val" x="100" y="88" text-anchor="middle" class="g-val">0%</text>
+                <text x="100" y="108" text-anchor="middle" class="g-lbl">FRAUD PROBABILITY</text>
+              </svg>
+              <div class="verdict-box">
+                <div id="verdict" class="verdict v-approve">APPROVE</div>
+                <p id="verdict-note" class="muted"></p>
+              </div>
             </div>
+          </div>
+
+          <!-- middle: explain + surface -->
+          <div class="panel explain reveal">
+            <div class="panel-h"><b>Why this score? <span class="muted">feature attribution</span></b></div>
+            <div id="attrib" class="attrib" aria-live="polite"></div>
+            <p class="mono tiny muted" id="logit-line"></p>
+
+            <div class="panel-h mt"><b>Decision surface</b><span class="muted tiny">drag to move the transaction ✥</span></div>
+            <div class="heat-wrap">
+              <canvas id="c-heat" class="heat" aria-label="Decision surface: transactions per hour versus amount"></canvas>
+              <span class="ax ax-y">amount ↑ ($, log)</span><span class="ax ax-x">txns / hour →</span>
+            </div>
+            <div class="legend tiny"><span><i class="lg lg-low"></i> low risk</span><span><i class="lg lg-high"></i> high risk</span><span><i class="lg lg-edge"></i> block threshold</span><span><i class="lg lg-f"></i> real fraud</span></div>
+          </div>
+
+          <!-- right: training -->
+          <div class="panel train reveal">
+            <div class="panel-h"><b>Model training</b><span class="pill mono" id="m-epoch-wrap">epoch <span id="m-epoch">0</span></span></div>
+            <div class="train-ctl">
+              <button class="btn btn-primary btn-sm" id="btn-train" type="button">▶ Train model</button>
+              <button class="btn btn-ghost btn-sm" id="btn-reset" type="button">Reset</button>
+            </div>
+            <div class="bar-track"><i id="train-bar"></i></div>
+            <p class="tiny muted" id="train-status" aria-live="polite"></p>
+
+            <div class="opts">
+              <label class="check"><input type="checkbox" id="opt-cost" checked><span></span> Cost-sensitive loss <em>(6× fraud weight)</em></label>
+              <label class="sel">Learning rate
+                <select id="opt-lr"><option value="0.03">0.03 (slow)</option><option value="0.1" selected>0.10</option><option value="0.5">0.50 (fast)</option></select>
+              </label>
+            </div>
+
+            <div class="charts">
+              <figure><figcaption>Training loss <span class="mono" id="m-loss">—</span></figcaption><canvas id="c-loss"></canvas></figure>
+              <figure><figcaption>ROC · test set <span class="mono">AUC <b id="m-auc">—</b></span></figcaption><canvas id="c-roc"></canvas></figure>
+            </div>
+
+            <div class="thr">
+              <label for="thr">Block threshold <output id="thr-val" class="mono">0.50</output></label>
+              <input type="range" id="thr" min="0.05" max="0.95" step="0.01" value="0.5">
+            </div>
+            <div class="stats">
+              <div><span>Precision</span><b id="m-prec">—</b></div>
+              <div><span>Recall</span><b id="m-rec">—</b></div>
+              <div><span>F1</span><b id="m-f1">—</b></div>
+            </div>
+            <div class="cm" aria-label="Confusion matrix">
+              <div class="cm-h"></div><div class="cm-h">pred fraud</div><div class="cm-h">pred legit</div>
+              <div class="cm-h side">actual fraud</div><div class="cm-c ok"><b id="cm-tp">0</b><small>caught</small></div><div class="cm-c bad"><b id="cm-fn">0</b><small>missed</small></div>
+              <div class="cm-h side">actual legit</div><div class="cm-c warn"><b id="cm-fp">0</b><small>false alarms</small></div><div class="cm-c ok"><b id="cm-tn">0</b><small>cleared</small></div>
+            </div>
+          </div>
         </div>
-    </div>
-    <!-- About End -->
+        <p class="fineprint reveal">Synthetic, seeded data generated in the browser (≈7% fraud, 14% of fraud made to look legitimate). Model: logistic regression with standardised log-features; attributions are exact SHAP values for a linear model. Production systems at Razorpay used XGBoost stacked with TensorFlow autoencoders on streaming Flink/Kafka features.</p>
+      </div>
+    </section>
 
-
-    <!-- Qualification Start -->
-    <div class="container-fluid py-5" id="qualification">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Qualification</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Education & Expericence</h1>
+    <!-- ===================== ASK AGENT ===================== -->
+    <section class="section alt" id="agent" aria-labelledby="agent-h">
+      <div class="wrap two">
+        <header class="sec-head left reveal">
+          <p class="kicker">02 — Agentic RAG</p>
+          <h2 id="agent-h">Ask my résumé <span class="grad">anything</span></h2>
+          <p class="sec-sub">A miniature retrieval-augmented agent grounded only in this résumé. It runs the same guard-railed loop I build for clinical teams — prompt-injection filter, intent routing, TF-IDF retrieval, re-ranking, a confidence gate that refuses to guess, and cited answers — all in your browser. Try to break it.</p>
+          <ul class="mini-list">
+            <li><b>Guardrails</b> injection filter + refuse-when-unsure</li>
+            <li><b>Retrieval</b> TF-IDF cosine + synonym expansion</li>
+            <li><b>Grounded</b> every answer cites a résumé bullet</li>
+          </ul>
+        </header>
+        <div class="agent reveal" id="ask-agent">
+          <div class="term-head"><span class="dots"><i></i><i></i><i></i></span><b>resume-agent — langgraph-style trace</b></div>
+          <div class="term-body">
+            <div class="chips-q" id="agent-chips"></div>
+            <div id="agent-out" class="agent-out" aria-live="polite">
+              <p class="muted placeholder">Pick a suggestion or ask your own question — e.g. <em>“Which projects used Kafka?”</em></p>
             </div>
-            <div class="row align-items-center">
-                <div class="col-12 mb-5">
-                    <h3 class="mb-4">My Education</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">M.S in Computer Science</h5>
-                            <p class="mb-2"><strong>Saint Louis University</strong> | <small>Aug 2023 - May 2025</small></p>
-                            <p style="text-align: justify;">Pursuing a Master’s in Computer Science with a focus on Software Development, Machine Learning and Generative AI. Worked on Generative AI and Large Language Models along with different Full-Stack projects. Coursework includes Deep Learning, Intro to AI, Algorithms, Software Engineering, Computer Networks. Hands-on experience in Web Development using different Tech Stacks(MERN, Java, Python etc.,). 
-
-                            </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">B.E in Electronics & Communication</h5>
-                            <p class="mb-2"><strong>Chandigarh University</strong> | <small>Aug 2019 - June 2023</small></p>
-                            <p style="text-align: justify;">Specialized in Embedded Systems, IoT, and Robotics. Interned at HighRadius as an AI Full-Stack Developer, worked on RaspBerry pi, Arduino beased projects, also developed my Coding and Development skills by working on some small web development projects. Strong foundation in software development, Robotics, and embedded technologies.</p>
-                        </div>
-                        
-                    </div>
-                </div>
-                <div class="col-12">
-                    <h3 class="mb-4">My Expericence</h3>
-                    <div class="border-left border-primary pt-2 pl-4 ml-2">
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Tech Lead at Open Source with SLU</h5>
-                            <p class="mb-2"><strong>Open Source with SLU</strong> | <small>Jan 2025 - Present</small></p>
-                            <p style="text-align: justify;">Led the MeltShiny open-source project as Tech Lead, overseeing feature development, code quality, and team collaboration.
-                                Spearheaded error handling improvements, refactored legacy modules, and mentored contributors in a fast-paced agile environment.</p>
-                            <p style="text-align: justify;"></p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">International Graduate Student Ambassador</h5>
-                            <p class="mb-2"><strong>Saint Louis University</strong> | <small>May 2024 - Dec 2024</small></p>
-                            <p style="text-align: justify;">
-                                Represented and mentored incoming international students at Saint Louis University, assisting with pre-arrival guidance and cultural integration.
-Played a key role in organizing orientation events for 1,000+ students and fostering a welcoming, inclusive campus environment.
-                                </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">Project Manager</h5>
-                            <p class="mb-2"><strong>Excelerate</strong> | <small>Jan 2024 - Apr 2024</small></p>
-                            <p style="text-align: justify;">
-                                Led project planning and execution for a global hackathon initiative at Excelerate, in collaboration with Global Shala.
-                                Utilized project management tools to coordinate cross-functional teams, streamline timelines, and deliver a successful international event.
-                                </p>
-                        </div>
-                        <div class="position-relative mb-4">
-                            <i class="far fa-dot-circle text-primary position-absolute" style="top: 2px; left: -32px;"></i>
-                            <h5 class="font-weight-bold mb-1">AI Full Stack Developer Intern</h5>
-                            <p class="mb-2"><strong>HighRadius</strong> | <small>Jan 2023 - May 2023</small></p>
-                            <p style="text-align: justify;">
-                                Worked as an AI and Java Full-Stack Developer Intern at HighRadius, building an AI-powered fintech B2B application to analyze client payment behaviors.
-Developed frontend (ReactJS) and backend (Java, Spring Boot) features, and implemented ML models to predict payment capacity with 45% improved accuracy.
-                                </p>
-                        </div>
-                        
-                        
-                        
-                    </div>
-                </div>
-            </div>
+            <form class="ask-form" autocomplete="off">
+              <span class="prompt">&gt;</span>
+              <input type="text" placeholder="Ask about fraud, LLMs, cloud, education…" aria-label="Ask a question about the résumé" maxlength="160">
+              <button class="btn btn-primary btn-sm" type="submit">Ask</button>
+            </form>
+          </div>
         </div>
+      </div>
+    </section>
+
+    <!-- ===================== EXPERIENCE ===================== -->
+    <section class="section" id="experience" aria-labelledby="exp-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">03 — Experience</p>
+          <h2 id="exp-h">Shipping ML where <span class="grad">the stakes are real</span></h2>
+          <p class="sec-sub">Oncology trials, hospital readmissions and card payments. Click any skill chip below to see exactly where it was used.</p>
+        </header>
+        <div class="skill-filter reveal" id="exp-filter" hidden><span>Highlighting <b id="exp-filter-name"></b> — <span id="exp-filter-count"></span></span><button type="button" id="exp-filter-clear" class="chip">Clear ✕</button></div>
+        <div class="timeline" id="timeline"></div>
+      </div>
+    </section>
+
+    <!-- ===================== PIPELINE ===================== -->
+    <section class="section alt" id="pipeline" aria-labelledby="pipe-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">04 — End-to-end systems</p>
+          <h2 id="pipe-h">From raw events to <span class="grad">monitored models</span></h2>
+          <p class="sec-sub">The shape of every system I ship, drawn from the actual stack across J&amp;J, Oracle Health and Razorpay. Hover or tap a stage.</p>
+        </header>
+        <div class="pipe reveal" id="pipe" role="list"></div>
+        <div class="pipe-detail reveal" id="pipe-detail" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ===================== SKILLS ===================== -->
+    <section class="section" id="skills" aria-labelledby="skills-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">05 — Toolkit</p>
+          <h2 id="skills-h">The <span class="grad">stack</span>, searchable</h2>
+          <p class="sec-sub">Filter by typing. Click a skill to light up every résumé bullet that proves it.</p>
+        </header>
+        <div class="skill-search reveal"><span aria-hidden="true">⌕</span><input id="skill-q" type="search" placeholder="Filter skills — try “kafka”, “llm”, “aws”…" aria-label="Filter skills"><small id="skill-n" class="mono"></small></div>
+        <div class="skill-grid" id="skill-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== EDUCATION ===================== -->
+    <section class="section alt" id="education" aria-labelledby="edu-h">
+      <div class="wrap">
+        <header class="sec-head reveal">
+          <p class="kicker">06 — Education</p>
+          <h2 id="edu-h">Foundations</h2>
+        </header>
+        <div class="edu-grid" id="edu-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== CONTACT ===================== -->
+    <section class="section contact" id="contact" aria-labelledby="contact-h">
+      <div class="wrap two">
+        <header class="sec-head left reveal">
+          <p class="kicker">07 — Contact</p>
+          <h2 id="contact-h">Let's build something <span class="grad">intelligent</span></h2>
+          <p class="sec-sub">Hiring for GenAI, agentic systems, MLOps or applied ML in healthcare and fintech? I'd love to hear about it.</p>
+          <ul class="contact-list">
+            <li><span>Email</span><a id="c-email"></a><button class="chip" type="button" id="copy-email">Copy</button></li>
+            <li><span>Location</span><b>Raritan, NJ</b></li>
+            <li><span>LinkedIn</span><a id="c-linkedin" target="_blank" rel="noopener">kurapati-abhilash</a></li>
+            <li><span>GitHub</span><a id="c-github" target="_blank" rel="noopener">akurapati1</a></li>
+          </ul>
+          <a class="btn btn-primary" href="Abhilash_Kurapati_AI_ML_Engineer_Resume.pdf" download>Download résumé (PDF) ↓</a>
+        </header>
+        <form class="panel form reveal" id="contactForm" novalidate>
+          <div class="panel-h"><b>Send a message</b></div>
+          <div class="f-row">
+            <label>Name<input type="text" name="name" id="name" required autocomplete="name"></label>
+            <label>Email<input type="email" name="email" id="email" required autocomplete="email"></label>
+          </div>
+          <label>Subject<input type="text" name="subject" id="subject" required></label>
+          <label>Message<textarea name="message" id="message" rows="5" required></textarea></label>
+          <div class="f-foot"><button class="btn btn-primary" type="submit" id="send-btn">Send message →</button><p id="form-status" class="tiny" role="status"></p></div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap foot-in">
+      <span>© <span id="year"></span> Abhilash Kurapati · AI/ML Engineer</span>
+      <span class="muted">Built with vanilla JS — no images, no frameworks. Press <kbd>⌘</kbd><kbd>K</kbd> to navigate.</span>
     </div>
-    <!-- Qualification End -->
+  </footer>
 
-
-    <!-- Skill Start -->
-    <div class="container-fluid py-5" id="skill">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Skills</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Skills</h1>
-            </div>
-            <div class="row align-items-center">
-                <div class="col-md-6">
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Spring Boot </h6>
-                            <h6 class="font-weight-bold"></h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-primary" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">React Js</h6>
-                            <h6 class="font-weight-bold"></h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-warning" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Java</h6>
-                            <h6 class="font-weight-bold"></h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6">
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">DSA</h6>
-                            <h6 class="font-weight-bold"></h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-danger" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Generative AI</h6>
-                            <h6 class="font-weight-bold"></h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-dark" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                    <div class="skill mb-4">
-                        <div class="d-flex justify-content-between">
-                            <h6 class="font-weight-bold">Django</h6>
-                            <h6 class="font-weight-bold"></h6>
-                        </div>
-                        <div class="progress">
-                            <div class="progress-bar bg-info" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
+  <!-- command palette -->
+  <div class="palette" id="palette" hidden role="dialog" aria-modal="true" aria-label="Command palette">
+    <div class="pal-box">
+      <input id="pal-input" type="text" placeholder="Type a command or search…" aria-label="Command search" autocomplete="off">
+      <ul id="pal-list" role="listbox"></ul>
+      <div class="pal-foot tiny muted"><span>↑↓ navigate</span><span>↵ select</span><span>esc close</span></div>
     </div>
-    <!-- Skill End -->
+  </div>
 
+  <noscript><p style="padding:2rem;text-align:center">This portfolio uses JavaScript for its interactive ML demos. Résumé PDF: <a href="Abhilash_Kurapati_AI_ML_Engineer_Resume.pdf">download</a>.</p></noscript>
 
-    <!-- Services Start -->
-    <div class="container-fluid pt-5" id="service">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Service</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Expertise</h1>
-            </div>
-            <div class="row pb-3">
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">SpringBoot</h4>
-                    </div>
-                    <p style="text-align: justify;">Spring Boot is one of my preferred frameworks for building scalable and robust Java-based applications. I have worked on a Cab Booking Application (YourRide) and a Linked-in Social Media application (connectU) using Springboot.</p>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Web Development</h4>
-                    </div>
-                    <p style="text-align: justify;">I worked on building several web applications using diffenrent tech stacks and frameworks including Django, Springboot, ReactJS, Java, Shiny(R), MERN and PostGreSQL which gave me the cofidence to learn and adapt new tech stacks in short period.</p>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-edit service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">AI ChatBots</h4>
-                    </div>
-                    <p style="text-align: justify;">I specialize in building AI chatbots and RAG applications, leveraging neural networks (PyTorch), SQL-driven AI agents, and Generative AI. I explore agentic AI and contribute to open-source projects, while sharing insights through technical blogs on Hashnode.</p>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-laptop-code service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">Django</h4>
-                    </div>
-                    <p style="text-align: justify;">I have been practicing Django for a while now and also developed a full-pledged discord like chat room application called "StudyBuddy". I also learnt some important concepts of computer networks while working on this project.</p>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fa fa-2x fa-edit service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">RAG Applications</h4>
-                    </div>
-                    <p style="text-align: justify;">I develop RAG applications that enhance chatbot responses by integrating generative AI with database retrieval. My experience includes optimizing knowledge-based AI systems, implementing retrieval pipelines, and improving contextual accuracy for more reliable outputs. </p>
-                </div>
-                <div class="col-lg-4 col-md-6 text-center mb-5">
-                    <div class="d-flex align-items-center justify-content-center mb-4">
-                        <i class="fab fa-2x fa-android service-icon bg-primary text-white mr-3"></i>
-                        <h4 class="font-weight-bold m-0">GEN AI Tools and Agents</h4>
-                    </div>
-                    <p style="text-align: justify;">I work with Generative AI tools and agents, building intelligent systems that process prompts, generate contextual responses, and interact with databases for dynamic outputs. My experience includes developing AI agents that integrate retrieval mechanisms, optimize response generation, and enhance user interactions through advanced AI models.</p>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Services End -->
-
-
-    <!-- Portfolio Start -->
-    <div class="container-fluid pt-5 pb-3 mb-5" id="portfolio">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Projects</h1>
-                <h1 class="position-absolute text-uppercase text-primary">My Portfolio</h1>
-            </div>
-            <div class="row">
-                <div class="col-12 text-center mb-2">
-                    <ul class="list-inline mb-4" id="portfolio-flters">
-                        <li class="btn btn-sm btn-outline-primary m-1 active"  data-filter="*">All</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".first">SpringBoot</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".second">Django</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".third">MERN</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".fourth">AI Chat Bots</li>
-                        <li class="btn btn-sm btn-outline-primary m-1" data-filter=".fifth">Open Source</li>
-                    </ul>
-                </div>
-            </div>
-            <div class="row portfolio-container">
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-28 135256.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="https://github.com/akurapati1/Uber_backEnd_Dev_App" target="_blank">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <h5 class="mb-1">GoRide</h5>
-                        <p style="text-align: justify;" class="mb-0 text-muted"><b>Tech stack: </b>SpringBoot, MVC, Spring Security, Hibernate, Mockito</p>
-                        <p> ----------------------</p>
-                        <p style="text-align: justify;" class="mb-0 text-muted">Developed a scalable backend system for a cab booking platform using Spring Boot. The application supports user and driver registration, ride booking, and payment processing. Leveraging Spring Web for RESTful APIs and Spring Data JPA with Hibernate for database management, the system ensures smooth interaction between components. Integrated PostGreSQL for persistent storage and Swagger for interactive API documentation.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item first">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-28 232903.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="https://github.com/akurapati1/LinkedIn_Backend_Dev_App" target="_blank">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <h5 class="mb-1">We Connect (Under Development)</h5>
-                        <p style="text-align: justify;" class="mb-0 text-muted"><b>Tech stack: </b>SpringBoot, Kafka, Microservice Architecture, Kubernetes</p>
-                        <p> ----------------------</p>
-                        <p style="text-align: justify;" class="mb-0 text-muted">Designed and implemented the backend architecture for WeConnect, a professional networking platform inspired by LinkedIn. Built scalable microservices using Spring Boot, enabling features like user profiles, connections, posts, and messaging. Integrated Apache Kafka for real-time communication and event-driven processing. Containerized services using Docker and orchestrated deployment with Kubernetes to ensure high availability and fault tolerance.
-
-                        </p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item second">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-28 235244.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="https://github.com/akurapati1/StudyBuddyUsingDjango" target="_blank">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <h5 class="mb-1">Study Buddy</h5>
-                        <p style="text-align: justify;" class="mb-0 text-muted"><b>Tech stack: </b>Python, HTML, Django, JavaScript, MVT Architecture</p>
-                        <p> ----------------------</p>
-                        <p style="text-align: justify;" class="mb-0 text-muted">Built a real-time discussion platform where users can create and join chat rooms centered around various topics. Implemented user authentication, room management, and team-based collaboration features with MVT Architecture. Designed intuitive UI for seamless navigation and dynamic interaction within chat rooms. I will be deploying this application soon and make it available for everyone to use fro free.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item third">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-28 234508.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="https://github.com/akurapati1/EasyBudgetProductionRepo" target="_blank" >
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <h5 class="mb-1">Easy Budget</h5>
-                        <p style="text-align: justify;" class="mb-0 text-muted"><b>Tech stack: </b>MERN Stack</p>
-                        <p> ----------------------</p>
-                        <p style="text-align: justify;" class="mb-0 text-muted">EasyBudgetProductionRepo is a full-stack web application designed to assist users in managing their budgets and savings goals. The application utilizes React for the frontend and Node.js with Express for the backend, while MongoDB serves as the database for storing user data, budgets, and savings objectives.</p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item fifth">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-29 000347.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="https://github.com/oss-slu/MeltShiny" target="_blank">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <h5 class="mb-1">MeltShiny</h5>
-                        <p style="text-align: justify;" class="mb-0 text-muted"><b>Tech stack: </b>R, Shiny, MeltR, Docker</p>
-                        <p> ----------------------</p>
-                        <p style="text-align: justify;" class="mb-0 text-muted">MeltShiny is an open-source application developed to modernize the analysis of DNA absorbance melting curves, facilitating the extraction of thermodynamic parameters related to nucleic acid folding. It addresses the limitations of the legacy MeltWin software by offering cross-platform compatibility and an intuitive graphical user interface (GUI). I Have been the tech lead for MeltShiny since Jan 2025. </p>
-                    </div>
-                </div>
-                <div class="col-lg-4 col-md-6 mb-4 portfolio-item fourth">
-                    <div class="position-relative overflow-hidden mb-2">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-29 001024.png" alt="">
-                        <div class="portfolio-btn bg-primary d-flex align-items-center justify-content-center">
-                            <a href="https://share.streamlit.io/user/akurapati1" target="_blank">
-                                <i class="fa fa-plus text-white" style="font-size: 60px;"></i>
-                            </a>
-                        </div>
-                    </div>
-                    <div class="text-center">
-                        <h5 class="mb-1">Gen AI ChatBots</h5>
-                        <p style="text-align: justify;" class="mb-0 text-muted"><b>Tech stack: </b> Python, Streamlit, LLMs, OpenAI, Groq, HiggingFace APIs</p>
-                        <p> ----------------------</p>
-                        <p style="text-align: justify;" class="mb-0 text-muted">Developed a diverse suite of interactive AI applications using Streamlit, focusing on natural language processing, deep learning, and machine learning. These bots demonstrate practical applications of modern AI models in real-world tasks such as prediction, classification, Q&A, summarization, and conversation. </p>
-                    </div>
-                </div>
-                
-</div>
-            </div>
-        </div>
-    </div>
-    <!-- Portfolio End -->
-
-<div>
-
-</div>
-    
-
-    <!-- Blog Start -->
-    <div class="container-fluid pt-5" id="blog">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Blog</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Latest Blog</h1>
-            </div>
-            <div class="row">
-                <div class="col-lg-4 mb-5">
-                    <div class="position-relative mb-4">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-26 182841.png" alt="">
-                        <div class="blog-date">
-                            <h4 class="font-weight-bold mb-n1">26</h4>
-                            <small class="text-white text-uppercase">Mar</small>
-                        </div>
-                    </div>
-                    <h5 class="font-weight-medium mb-4">Roadmap to Learn Springboot from 0 to 100</h5>
-                    <a class="btn btn-sm btn-outline-primary py-2" href="https://roadmapforspringbootbyab.hashnode.dev/roadmap-to-master-spring-boot" target="_blank">Read More</a>
-                </div>
-                <div class="col-lg-4 mb-5">
-                    <div class="position-relative mb-4">
-                        <img class="img-fluid rounded w-100" src="img\Screenshot 2025-03-29 234522.png" alt="">
-                        <div class="blog-date">
-                            <h4 class="font-weight-bold mb-n1">28</h4>
-                            <small class="text-white text-uppercase">Feb</small>
-                        </div>
-                    </div>
-                    <h5 class="font-weight-medium mb-4">Only Two Courses You Need to Master Gen AI</h5>
-                    <a class="btn btn-sm btn-outline-primary py-2" href="https://recommended-courses-for-genai-and-statistics-for-ai.hashnode.dev/two-courses-that-can-kick-start-your-ai-and-genai-journey" target="_blank">Read More</a>
-                </div>
-                
-            </div>
-        </div>
-    </div>
-    <!-- Blog End -->
-
-
-    <!-- Contact Start -->
-    <div class="container-fluid py-5" id="contact">
-        <div class="container">
-            <div class="position-relative d-flex align-items-center justify-content-center">
-                <h1 class="display-1 text-uppercase text-white" style="-webkit-text-stroke: 1px #dee2e6;">Contact</h1>
-                <h1 class="position-absolute text-uppercase text-primary">Contact Me</h1>
-            </div>
-            <div class="row justify-content-center">
-                <div class="col-lg-8">
-                    <div class="contact-form text-center">
-                        <div id="success"></div>
-                        <form id="contactForm" onsubmit="sendEmail(); return false;">
-                            <div class="form-row">
-                                <div class="control-group col-sm-6">
-                                    <input type="text" class="form-control p-4" name="name" id="name" placeholder="Your Name"
-                                        required="required" data-validation-required-message="Please enter your name" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                                <div class="control-group col-sm-6">
-                                    <input type="email" class="form-control p-4" name="email" id="email" placeholder="Your Email"
-                                        required="required" data-validation-required-message="Please enter your email" />
-                                    <p class="help-block text-danger"></p>
-                                </div>
-                            </div>
-                            <div class="control-group">
-                                <input type="text" class="form-control p-4" name="subject" id="subject" placeholder="Subject"
-                                    required="required" data-validation-required-message="Please enter a subject" />
-                                <p class="help-block text-danger"></p>
-                            </div>
-                            <div class="control-group">
-                                <textarea class="form-control py-3 px-4" rows="5" name="message" id="message" placeholder="Message"
-                                    required="required" data-validation-required-message="Please enter your message"></textarea>
-                                <p class="help-block text-danger"></p>
-                            </div>
-                            <div>
-                                <button class="btn btn-outline-primary" type="submit" id="sendMessageButton">Send Message</button>
-                            </div>
-                        </form>
-                        
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-    <!-- Contact End -->
-<!-- EmailJS SDK -->
-<script src="https://cdn.emailjs.com/dist/email.min.js"></script>
-<script>
-    (function () {
-        emailjs.init("oFUVNWFX6nw5EElnu"); // Replace with your EmailJS Public Key
-    })();
-
-    function sendEmail() {
-        emailjs.sendForm("service_563hf68", "template_uygct2e", "#contactForm")
-            .then(function (response) {
-                alert("Message sent successfully!");
-                document.getElementById("contactForm").reset();
-            }, function (error) {
-                alert("Failed to send message. Please try again later.");
-                console.log("EmailJS Error:", error);
-            });
-    }
-</script>
-
-
-    <!-- Footer Start -->
-    <div class="container-fluid bg-primary text-white mt-0 py-5 px-sm-0 px-md-5">
-        <div class="container text-center py-5">
-            <div class="d-flex justify-content-center mb-4">
-                <a class="btn btn-light btn-social mr-2" href="https://hashnode.com/@abkurapati" target="_blank"><i class="fas fa-pen-nib"></i></a>
-                <a class="btn btn-light btn-social mr-2" href="https://github.com/akurapati1" target="_blank"><i class="fab fa-github"></i></a>
-                <a class="btn btn-light btn-social mr-2" href="https://www.linkedin.com/in/kurapati-abhilash/" target="_blank"><i class="fab fa-linkedin-in"></i></a>
-                <a class="btn btn-light btn-social" href="https://www.instagram.com/abkurapati/" target="_blank"><i class="fab fa-instagram"></i></a>
-            </div>
-            
-            <p class="m-0"> <a class="text-white font-weight-bold" href="#">Go to Top</a>.   Designed by <a class="text-white font-weight-bold" href="#">Abhilash Kurapati</a>
-            </p>
-        </div>
-    </div>
-    <!-- Footer End -->
-
-    <!-- Scroll to Bottom -->
-    <i class="fa fa-2x fa-angle-down text-white scroll-to-bottom"></i>
-
-    <!-- Back to Top -->
-    <a href="#" class="btn btn-outline-dark px-0 back-to-top"><i class="fa fa-angle-double-up"></i></a>
-
-
-    <!-- JavaScript Libraries -->
-    <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-    <script src="lib/typed/typed.min.js"></script>
-    <script src="lib/easing/easing.min.js"></script>
-    <script src="lib/waypoints/waypoints.min.js"></script>
-    <script src="lib/owlcarousel/owl.carousel.min.js"></script>
-    <script src="lib/isotope/isotope.pkgd.min.js"></script>
-    <script src="lib/lightbox/js/lightbox.min.js"></script>
-
-    
-    <!-- Template Javascript -->
-    <script src="js/main.js"></script>
+  <script src="https://cdn.emailjs.com/dist/email.min.js" async></script>
+  <script src="js/data.js"></script>
+  <script src="js/neural.js"></script>
+  <script src="js/fraud-lab.js"></script>
+  <script src="js/ask-agent.js"></script>
+  <script src="js/main.js"></script>
 </body>
-
 </html>
